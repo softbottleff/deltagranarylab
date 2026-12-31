@@ -11,6 +11,8 @@ int main() {
     misty_willow::build_prefix_sums();
     misty_willow::sum_pascal_triangle_entries();
     misty_willow::count_bits_inside_range();
+    misty_willow::remove_minimum_invalid_parentheses();
+    misty_willow::detect_smith_number();
     ivory_ember();
     serene_willow();
     lunar_ember();

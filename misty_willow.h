@@ -10,6 +10,8 @@ namespace misty_willow {
     void build_prefix_sums();
     void sum_pascal_triangle_entries();
     void count_bits_inside_range();
+    void remove_minimum_invalid_parentheses();
+    void detect_smith_number();
 
 }
 
