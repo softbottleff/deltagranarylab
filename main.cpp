@@ -1,0 +1,19 @@
+#include "misty_willow.h"
+
+extern "C" int silver_canyon();
+extern "C" void ivory_ember();
+extern "C" void serene_willow();
+extern "C" void lunar_ember();
+extern "C" void gentle_lantern();
+
+int main() {
+    misty_willow::absolute_value_branchless();
+    misty_willow::build_prefix_sums();
+    misty_willow::sum_pascal_triangle_entries();
+    misty_willow::count_bits_inside_range();
+    ivory_ember();
+    serene_willow();
+    lunar_ember();
+    gentle_lantern();
+    return silver_canyon();
+}
