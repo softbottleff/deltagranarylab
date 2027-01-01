@@ -12,6 +12,8 @@ namespace misty_willow {
     void count_bits_inside_range();
     void remove_minimum_invalid_parentheses();
     void detect_smith_number();
+    void detect_single_bit_difference();
+    void run_busy_beaver_tape();
 
 }
 

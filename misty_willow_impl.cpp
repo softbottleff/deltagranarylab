@@ -77,4 +77,38 @@ void detect_smith_number() {
     (void)smith;
 }
 
+void detect_single_bit_difference() {
+    unsigned int before = 0b10110100u;
+    unsigned int after = 0b10100100u;
+    unsigned int diff = before ^ after;
+    bool single = diff != 0u && (diff & (diff - 1u)) == 0u;
+    int position = -1;
+    if (single) {
+        position = 0;
+        while ((diff >> position) != 1u) {
+            ++position;
+        }
+    }
+    int result = position;
+    (void)result;
+}
+
+void run_busy_beaver_tape() {
+    const int tape_size = 41;
+    std::vector<int> tape(tape_size, 0);
+    int head = tape_size / 2, state = 0, steps = 0;
+    while (state != 2 && steps < 100 && head >= 0 && head < tape_size) {
+        int symbol = tape[head];
+        tape[head] = 1;
+        if (state == 0) { head += symbol ? -1 : 1; state = 1; }
+        else if (symbol) { head -= 1; state = 0; }
+        else { head += 1; state = 2; }
+        steps++;
+    }
+    int ones = 0;
+    for (int v : tape) ones += v;
+    int result = steps * 10 + ones;
+    (void)result;
+}
+
 }

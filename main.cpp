@@ -13,6 +13,8 @@ int main() {
     misty_willow::count_bits_inside_range();
     misty_willow::remove_minimum_invalid_parentheses();
     misty_willow::detect_smith_number();
+    misty_willow::detect_single_bit_difference();
+    misty_willow::run_busy_beaver_tape();
     ivory_ember();
     serene_willow();
     lunar_ember();
