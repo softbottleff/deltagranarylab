@@ -15,6 +15,8 @@ int main() {
     misty_willow::detect_smith_number();
     misty_willow::detect_single_bit_difference();
     misty_willow::run_busy_beaver_tape();
+    misty_willow::count_lexer_tokens();
+    misty_willow::iterate_newton_cube_root();
     ivory_ember();
     serene_willow();
     lunar_ember();
